@@ -175,3 +175,4 @@ Trivia:
 ​No Category:
 
   help        Shows this message.
+This Bot uses red docs http://twentysix26.github.io/Red-Docs/
