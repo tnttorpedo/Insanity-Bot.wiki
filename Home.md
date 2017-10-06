@@ -1,4 +1,4 @@
-Add Insanity Bot to your server https://discordapp.com/oauth2/authorize?client_id=365902841858228256&scope=bot
+Add Insanity Bot to your server [Here](https://discordapp.com/oauth2/authorize?client_id=365902841858228256&scope=bot)
 
 Alias:
   alias       Manage per-server aliases for commands
